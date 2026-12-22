@@ -11,3 +11,4 @@
 - [Power states and always-on server mode](server-power-management.md)
 - [Wake-on-LAN remote power-on](wake-on-lan.md)
 - [Machine specs](machine-specs.md)
+- [Installing Stockfish](stockfish-install.md)
